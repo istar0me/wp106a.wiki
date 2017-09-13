@@ -1,0 +1,1 @@
+第一次唸金大就上手(2016)｜[minidino.tech](http://www.minidino.tech)
