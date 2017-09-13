@@ -8,3 +8,4 @@
     * 如果引用人用的開放人的套件，則引用人的套件也必須要開源
 * MIT 授權：用了我的軟體不用開放原始碼，但需標示使用了我的軟體，並標記使用 MIT 授權
 * 在 GitHub 中使用 Fork, Issue留言, markdown, Wiki 功能
+* [提問的智慧](https://ryanhanwu.gitbooks.io/how-to-ask-questions-the-smart-way/content/)
