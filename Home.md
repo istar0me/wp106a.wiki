@@ -1,5 +1,5 @@
 # 林柏億的學習筆記
-### 2017/9/13
+### Week1 (2017/9/13)
 
 * 簡介 [Electron.js](https://electron.atom.io/) 的歷史
 * Electron.js 可以使用 npm 的模組(但 qt 不行)
