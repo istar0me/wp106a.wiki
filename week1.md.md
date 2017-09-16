@@ -1,4 +1,3 @@
-### Week1 (2017/9/13)
 # 安裝Electron步驟
 1. 安裝node.js
     * 先用`node -v`查看是否已安裝
