@@ -2,3 +2,86 @@
 * 03 timer
     * a : 完整版時間
     * b : 簡潔版時間
+* 本次作業
+    * 簡單版 : 碼表
+        * 也可以利用`cleartimeout`
+    * 複雜版 : 行事曆(到指定時間會跳出通知)
+
+```javascript
+state = (state==="stop")?"start":"stop"`
+```
+
+equivalent to
+```javascript
+if (state = "stop") {
+    state = "start"
+}
+else state = "stop"
+```
+
+```javascript
+var n = {
+    "num0":0,
+    "num1":1
+}
+for (i in n) {
+    console.log(n[i])
+}
+```
+
+### for (var ... of/in ...)
+
+```javascript
+var iterable = [1, 2, 3];
+
+for (var value of iterable) {
+  value += 1;
+  console.log(value);
+}
+
+// output: 2,3,4
+```
+
+```javascript
+var iterable5 = [6, 7, 8, 9];
+
+for (var value in iterable5) {
+  value += 1;
+  console.log(value);
+}
+// output: 01, 11, 21, 31
+```
+
+### 正規表達式
+判別一個 string 是否為網址
+```javascript
+var url = /http:\/\/[a-zA-Z0-9./]+/
+// undefined
+url.test('http://www.google.com')
+// true
+```
+參數說明
+```javascript
+/g : global 全域比對
+/i : ignore 沒區分大小寫
+/m : multiline 多行比對
+
+\d : 數字 (相等於[0-9])
+\D : 非數字 (相等於[^0-9])
+\s : 空白字元
+\S : 非空白字元
+\w : 數字、字母與底線 (相等於[a-zA-Z0-9_])
+\W : 非\w
+```
+
+```javascript
+<傳入值>.split(<正規表達式>)
+> r.split(/\s+/)
+
+<傳入值>.match(<正規表達式>)
+> 
+
+
+<正規表達式>.test(<傳入值>)
+> url.test('http://google.com')
+```
