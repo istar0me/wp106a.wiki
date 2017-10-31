@@ -53,7 +53,8 @@ for (var value in iterable5) {
 ```
 
 ### 正規表達式
-判別一個 string 是否為網址
+* 判別一個 string 是否為網址
+* 參考 : [正規表示式 Regular Expression | 就是愛程式](https://atedev.wordpress.com/2007/11/23/%E6%AD%A3%E8%A6%8F%E8%A1%A8%E7%A4%BA%E5%BC%8F-regular-expression/)
 ```javascript
 var url = /http:\/\/[a-zA-Z0-9./]+/
 // undefined
