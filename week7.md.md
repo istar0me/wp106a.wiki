@@ -11,3 +11,6 @@
 
 ### 幫 div 套用外部 CSS(未解)
 * [css - Div with external stylesheet? - Stack Overflow](https://stackoverflow.com/questions/16356939/div-with-external-stylesheet)
+
+* [change `Open Visual Studio here` from right-click to Shift + right-click](https://goo.gl/YbiQgR)
+* [非同步(Asynchronous)與同步(Synchronous)的差異 – Elsa Wang – Medium](https://medium.com/@hyWang/%E9%9D%9E%E5%90%8C%E6%AD%A5-asynchronous-%E8%88%87%E5%90%8C%E6%AD%A5-synchronous-%E7%9A%84%E5%B7%AE%E7%95%B0-c7f99b9a298a)
