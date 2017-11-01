@@ -5,13 +5,17 @@
     * 其中一個視窗(Window)/標籤(Tab)當掉，不會影響其他視窗/標籤
     * 因為不能直接跨行程通訊，因此安全性較好
 
-Communication|Main|   |Renderer
--------------|----|---|--------
-Remote       |    | ->|
-IPC          |    |<->|
+### 傳輸方向
+Communication|Main|data path|Renderer
+-------------|----|---------|--------
+Remote       |    |    ->   |
+IPC          |    |   <->   |
 
+* 箭頭所指的方向代表資料能傳輸的方向
 * Remote : Renderer 能提取 Main Process 的內容
-* IPC(Interprocess Communication) : 可雙向提取
+    * `const { Menu, dialog } = require('electron').remote`
+    > 上面這行程式碼出現在 Editor.js(Renderer Process) 中，代表若要在 Renderer Process 中使用 dialog 與 Menu API，需透過 remote 方法居中協調處理
+* IPC(Interprocess Communication) : 雙向都能提取
 
 ### 常用 API 區分
 ![](media/1--zqAENneDn62xAKmrPTqnA.png)
@@ -25,6 +29,7 @@ IPC          |    |<->|
     * webFrame (可當作載入 HTML 頁面)
 
 > 這邊特別釐清 BrowserWindow(紅) 與 webFrame(綠)
+
 ![](media/20171101_232504.png)
 * BrowserWindow 代表一整個視窗(紅)
 * webFrame 代表視窗內載入的框架(綠)，通常會在此放入網頁內容
