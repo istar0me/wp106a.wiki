@@ -1,3 +1,35 @@
+# Main v.s. Renderer Process
+### 為什麼要採用 Multiple Process?
+* 因為 electron.js 的架構源自 Chrominum，因此繼承 Chromium 上每個 Tab(標籤) 都是一個獨立 Process 的概念
+* 優點
+    * 其中一個視窗(Window)/標籤(Tab)當掉，不會影響其他視窗/標籤
+    * 因為不能直接跨行程通訊，因此安全性較好
+
+Communication|Main|   |Renderer
+-------------|----|---|--------
+Remote       |    | ->|
+IPC          |    |<->|
+
+* Remote : Renderer 能提取 Main Process 的內容
+* IPC(Interprocess Communication) : 可雙向提取
+
+### 常用 API 區分
+![](media/1--zqAENneDn62xAKmrPTqnA.png)
+
+* Main Process
+    * BrowserWindow
+    * dialog (showOpenDialog, showSaveDialog, etc.)
+    * Menu (File, Edit, View, Window, Help, 也能夠自訂)
+* Renderer Process
+    * remote
+    * webFrame (可當作載入 HTML 頁面)
+
+> 這邊特別釐清 BrowserWindow(紅) 與 webFrame(綠)
+![](media/20171101_232504.png)
+* BrowserWindow 代表一整個視窗(紅)
+* webFrame 代表視窗內載入的框架(綠)，通常會在此放入網頁內容
+* 如果沒有載入 webFrame，則上圖將全部都是 BrowserWindow
+
 # 雜記
 * 範例之後再看，現在主要要開始寫 project
 * 這學期至少要有一個專案，最好要有兩個(期中+期末)，或者是期中(簡易)+期末(進階)
