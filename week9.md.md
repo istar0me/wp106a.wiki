@@ -80,6 +80,9 @@ w3school 在 [function closure](https://goo.gl/1uLw6H) 裡面寫道 :
 
     但寫個小程式試跑卻會發生錯誤 :
     ![](media/20171113_112410.png)
+2. 處理 `git push` 出現的 `fatal: TaskCanceledException encountered.` 問題
+* A : 輸入 `git config --global credential.helper wincred`
+* 參考 : [git - Is there a way to skip password typing when using https:// on GitHub? - Stack Overflow](https://stackoverflow.com/questions/5343068/is-there-a-way-to-skip-password-typing-when-using-https-on-github)
 
 # 雜記
 
