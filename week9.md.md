@@ -27,6 +27,60 @@
     * -D : save-dev
 * `touch gulpfile.js`
 
+# function statements v.s. function expressions
+### function statements
+* 不會直接回傳一個值
+* 因為會 [hoisting (提升)](https://goo.gl/5z4G1o)，因此能在函數宣告前呼叫
+* 範例 :
+
+```js
+// call function before declaration
+console.log(`greeting_before : ${greeting()}`) // hello
+
+// function statements
+function greeting() {
+    return ("hello");
+}
+
+// call function after declaration
+console.log(`greeting_after : ${greeting()}`) // hello
+```
+
+### function expressions
+* 輸入後能直接回傳一個值
+    * 如在 console 中輸入 a = 3 時，會直接回傳 3 的值
+
+```js
+a = 3 // 此時回傳 3
+```
+
+* 函數宣告前，不能夠呼叫它
+    * 範例 :
+
+```js
+// call function before declaration
+console.log(`greeting_before : ${greeting()}`); // greeting is not a function
+
+// function expression
+var greeting = function () {
+    return ("hello");
+}
+
+// call function after declaration
+console.log(`greeting_after : ${greeting()}`); // greeing_after : hello
+```
+
+* 參考 : [[筆記] 進一步談JavaScript中函式的建立─function statements and function expressions ~ PJCHENder<br>那些沒告訴你的小細節](https://pjchender.blogspot.tw/2016/03/javascriptfunction-statements-and.html)
+
+
+# Q&A
+1. function scope 問題
+w3school 在 [function closure](https://goo.gl/1uLw6H) 裡面寫道 :
+    > Variables created without the keyword var, are always global, even if they are created inside a function.
+
+    但寫個小程式試跑卻會發生錯誤 :
+    ![](media/20171113_112410.png)
+
 # 雜記
 
 ### 如果老師有更新檔案，本機端該如何同步檔案呢？
@@ -92,11 +146,3 @@ git push origin master
 ```
 
 * 參考 : [更新從 GitHub 上 fork 出來的 repository (或是同步兩個不同 server 端的 repository) | Peter Dave Hello's Blog](https://www.peterdavehello.org/2014/02/update_forked_repository/)
-
-# Q&A
-1. function scope 問題
-w3school 在 [function closure](https://goo.gl/1uLw6H) 裡面寫道 :
-    > Variables created without the keyword var, are always global, even if they are created inside a function.
-
-    但寫個小程式試跑卻會發生錯誤 :
-    ![](media/20171113_112410.png)
