@@ -24,3 +24,37 @@
     * Heroku
     * Amazon AWS
     * Google Cloud
+
+# Q&A
+* Q: 當執行 server 時遇到以下錯誤 :
+```
+C:\Users\lin\GD\1.Class\106-1\視窗程式設計\wp106a\code\nodejs\server\express>node staticServer.js
+events.js:163
+      throw er; // Unhandled 'error' event
+      ^
+
+Error: listen EADDRINUSE :::3000
+    at Object.exports._errnoException (util.js:1050:11)
+    at exports._exceptionWithHostPort (util.js:1073:20)
+    at Server.setupListenHandle [as _listen2] (net.js:1263:14)
+    at listenInCluster (net.js:1304:12)
+    at Server.listen (net.js:1402:7)
+    at Function.listen (C:\Users\lin\GD\1.Class\106-1\視窗程式設計\wp106a\code\nodejs\server\express\node_modules\express\lib\application.js:618:24)
+    at Object.<anonymous> (C:\Users\lin\GD\1.Class\106-1\視窗程式設計\wp106a\code\nodejs\server\express\staticServer.js:8:20)
+    at Module._compile (module.js:571:32)
+    at Object.Module._extensions..js (module.js:580:10)
+    at Module.load (module.js:488:32)
+```
+* A: 代表原先的 Server 沒有關閉，因此 3000 port 目前使用中
+* 因此可以到開 Server 的終端機按下 Ctrl + C，或者是透過以下指令檢查並強制關閉 :
+    * `netstat -aon | findstr 3000`
+        ```
+        TCP    0.0.0.0:3000           0.0.0.0:0              LISTENING       18312
+        TCP    127.0.0.1:3000         127.0.0.1:13993        ESTABLISHED     18312
+        TCP    127.0.0.1:13993        127.0.0.1:3000         ESTABLISHED     11516
+        TCP    [::]:3000              [::]:0                 LISTENING       18312
+        ```
+    * `taskkill /f -pid <上面的pid>`，這邊是 `taskkill /f -pid 18312`
+        ```
+        成功: 處理程序 PID 18312 已經終止了。
+        ```
