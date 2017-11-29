@@ -58,3 +58,6 @@ Error: listen EADDRINUSE :::3000
         ```
         成功: 處理程序 PID 18312 已經終止了。
         ```
+    * 參考 : [我尝试第一个例子，但是遇到了错误：events.js:160 throw er; // Unhandled 'error' event · Issue #21 · weexteam/article](https://github.com/weexteam/article/issues/21#issuecomment-227338190)
+    * If you want to install something that you want to get at with require(), don't install it globally (-g).
+        * 來源 : [Cannot find module when installed globally · Issue #3865 · nodejs/node](https://github.com/nodejs/node/issues/3865#issuecomment-157188548)
