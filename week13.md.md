@@ -1,4 +1,4 @@
-### 包裝 electron app
+# 包裝 electron app
 * 不推薦上次軟體工程的作法
 * 推薦使用 Electron-builder
 * Electron-builder 優點 : 能夠設定自動更新
@@ -9,11 +9,22 @@
 * powershell 能用命令列"永久"設定環境變數 (cmd也能設定環境變數，但只是暫時的)
     * 另外一種設定環境變數的方式則是在控制臺
 
+### 建議操作步驟
+```
+git init
+git remote add origin <electron-builder-example git url>
+git add -A
+git commit -m 'init'
+git push --force origin master
+npm run publish
+```
 
 ### electron-builder-example 錯誤訊息
 * 重新啟動 shell / cmd/powershell 之後，環境變數才會生效。
-* ~~遇到以下問題，刪除 `{user}\AppData\Local\electron-builder\cache\nsis` 下檔案即可正常執行 : ~~
-    * 來源 : [Cannot building NSIS · Issue #1181 · electron-userland/electron-builder](https://goo.gl/SHh68D)
+
+* ~~遇到以下問題，刪除 `{user}\AppData\Local\electron-builder\cache\nsis` 下檔案即可正常執行 :~~
+    * ~~來源 : [Cannot building NSIS · Issue #1181 · electron-userland/electron-builder](https://goo.gl/SHh68D)~~
+    * 以下問題代表編碼錯誤，路徑名稱不能有中文
 ```
 PS C:\Users\lin\GD\1.Class\106-1\視窗程式設計\electron-updater-example> npm run publish
 
@@ -76,13 +87,4 @@ npm ERR! This is probably not a problem with npm. There is likely additional log
 
 npm ERR! A complete log of this run can be found in:
 npm ERR!     C:\Users\lin\AppData\Roaming\npm-cache\_logs\2017-12-06T06_58_35_810Z-debug.log
-```
-
-```
-git init
-git remote add origin <electron-builder-example git url>
-git add -A
-git commit -m 'init'
-git push --force origin master
-npm run publish
 ```
