@@ -1,3 +1,4 @@
+### hoisting
 var 會自動提升到區塊的最前面，造成後宣告先使用
 ```js
 var file = dialog.showOpenDialog(
@@ -20,8 +21,7 @@ var file = dialog.showOpenDialog(
 ```
 
 ES6 Destructing
-![變量的解構賦值|ECMAScript 6 入門](http://es6.ruanyifeng.com/#docs/destructuring)
-![]()
+* [變量的解構賦值|ECMAScript 6 入門](http://es6.ruanyifeng.com/#docs/destructuring)
 ```js
 const { dialog } = require('electron').remote
 // 相等於 const dialog = require('electron').remote.dialog

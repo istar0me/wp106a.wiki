@@ -1,3 +1,4 @@
+# 期末專案想法
 field :
 * type (如早午晚餐)
 * commodity (如乾麵)

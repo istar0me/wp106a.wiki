@@ -1,4 +1,4 @@
-# 包裝 electron app
+# 打包 electron app(Elctron-builder)
 * 不推薦上次軟體工程的作法
 * 推薦使用 Electron-builder
 * Electron-builder 優點 : 能夠設定自動更新

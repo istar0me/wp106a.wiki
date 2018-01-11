@@ -2,4 +2,4 @@
 
 .innerHTML
 innertext
-(可以輸入的欄位).vale
+(可以輸入的欄位).val
