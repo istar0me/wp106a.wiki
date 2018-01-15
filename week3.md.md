@@ -58,7 +58,7 @@ url.test('http://www.google.com')
 // true
 ```
 參數說明
-```javascript
+```
 /g : global 全域比對
 /i : ignore 沒區分大小寫
 /m : multiline 多行比對
@@ -71,7 +71,7 @@ url.test('http://www.google.com')
 \W : 非\w
 ```
 
-```javascript
+```
 <傳入值>.split(<正規表達式>)
 > r.split(/\s+/)
 
