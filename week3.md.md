@@ -29,27 +29,23 @@ for (i in n) {
 }
 ```
 
-### for (var ... of/in ...)
+### for (... of/in ...)
+```js
+var iterable = [94, 87];
+var forOfOutput = [];
+var forInOutput = [];
 
-```javascript
-var iterable = [1, 2, 3];
-
+// for ... in ... 會取得 index 的 value
 for (var value of iterable) {
-  value += 1;
-  console.log(value);
+    forOfOutput.push(value)
 }
+console.log(forOfOutput)  // [94,87]
 
-// output: 2,3,4
-```
-
-```javascript
-var iterable5 = [6, 7, 8, 9];
-
-for (var value in iterable5) {
-  value += 1;
-  console.log(value);
+// for ... of ... 會取得 index 的值 ( 注意為字串 )
+for (var value in iterable) {
+    forInOutput.push(value)
 }
-// output: 01, 11, 21, 31
+console.log(forInOutput) // ['0','1']
 ```
 
 ### 正規表達式
