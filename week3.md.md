@@ -35,13 +35,13 @@ var iterable = [94, 87];
 var forOfOutput = [];
 var forInOutput = [];
 
-// for ... in ... 會取得 index 的 value
+// for ... in ... 會取得 index 所對應的 value
 for (var value of iterable) {
     forOfOutput.push(value)
 }
 console.log(forOfOutput)  // [94,87]
 
-// for ... of ... 會取得 index 的值 ( 注意為字串 )
+// for ... of ... 會取得 index 本身的值 ( 注意為字串 )
 for (var value in iterable) {
     forInOutput.push(value)
 }
